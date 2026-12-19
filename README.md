@@ -50,6 +50,17 @@ Not every project uses every layer. Each featured project is described according
 
 Private client projects are identified as private. Their source code is not linked publicly; walkthroughs or screenshots should be shared only where the client has approved disclosure.
 
+## Services
+
+- Business websites and responsive storefronts.
+- QR digital menus and bilingual catalogues.
+- Booking, enquiry and business workflow interfaces.
+- Custom web applications, dashboards and API/database integration.
+- Website improvements and maintenance.
+- **Google Ads campaign setup and local promotion:** campaign planning, keyword research, Search ad copy, location targeting and conversion-measurement setup.
+
+Google Ads media spend is paid separately by the client to Google. Campaign performance depends on the offer, market, landing page, budget and other factors; clicks, leads and sales are not guaranteed. The portfolio owner does not claim Google Partner status or Google certification.
+
 ## Technology areas
 
 HTML, CSS, JavaScript, React, TypeScript, Node.js, Express, Python, Flutter, MongoDB, Cloudflare Workers/Pages, Git and GitHub.
@@ -76,7 +87,8 @@ The site uses relative paths for its local CSS, JavaScript and favicon assets. N
 
 ## Contact
 
-Email: `Tirumalamanda31@gmail.com`  
+Phone / WhatsApp: `+91 89855 79991`  
+Email: `tirumalamanda31@gmail.com`  
 GitHub: https://github.com/shiva31rama-cell  
 LinkedIn: https://www.linkedin.com/in/tirumala-manda-983993336
 
