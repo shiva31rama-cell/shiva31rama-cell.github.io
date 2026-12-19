@@ -10,6 +10,7 @@ A static, responsive portfolio for **Manda Tirumala Shiva Rama Krishna Gupta**, 
 This portfolio is designed for business owners and prospective clients. It presents selected work by project type, explains what each implementation actually contains, distinguishes public source from private client work, and makes it easy to enquire about a new project.
 
 The portfolio deliberately avoids presenting every repository as production software. Prototype status, private-source status, incomplete integrations and important limitations are disclosed where relevant.
+Project-card artwork is illustrative CSS mockup rather than captured screenshots of the actual applications. Request an approved walkthrough where a live interface can be shared.
 
 ## Featured work
 
