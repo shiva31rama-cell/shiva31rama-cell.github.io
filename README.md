@@ -21,7 +21,7 @@ The portfolio uses a text-led project list rather than fabricated interface mock
 - **Biryani Spot Digital Menu** — 113 menu entries across 13 categories, bilingual display, search, dietary filters, Half/Full pricing and PWA/offline app-shell support.
 - **Vemparajugari Vantillu** — restaurant and pickle catalogue in one bilingual experience, with item details, search, install metadata and an offline app-shell fallback.
 - **7 Senses Digital Menu** — static English/Telugu menu with 251 listed rows across 32 categories, predictive search, food filters, signature-dish discovery and four selectable themes. It does not include ordering, payment or an admin backend. Source repository is private.
-- **Chocodew — The Bakeshop** — premium bilingual menu with keyboard-assisted search, sticky category navigation, size selection, favourites and a waiter-ready order list. It does not process online payments or submit orders automatically. Source repository is private.
+- **Chocodew — The Bakeshop** — premium bilingual menu with keyboard-assisted search, sticky category navigation, size selection, favourites and a waiter-ready order list. It does not process online payments or submit orders automatically. Source repository is private.\n- **Venkateswara Book Store Corner** — an existing WordPress e-commerce website taken over for maintenance and planned updates. Its inherited stack includes WooCommerce, PHP, Razorpay and Hostinger; this is continuation work, not a from-scratch build.
 
 ### Software systems
 
@@ -48,9 +48,9 @@ A project may involve several layers beyond the visual interface:
 
 Not every project uses every layer. Each featured project is described according to its documented scope rather than implying that all capabilities are present everywhere.
 
-## Project ownership and attribution
+## Inherited project work
 
-**Venkateswara Nook Store Corner is not a project developed by the portfolio owner.** It is a separate WordPress website built by another developer. This portfolio does not claim its design, implementation, development or deployment credit, and it is intentionally excluded from the selected-work project count.
+**Venkateswara Book Store Corner** is an existing WordPress e-commerce website that I have taken over for maintenance and planned updates. The inherited stack includes WordPress, WooCommerce, PHP, Razorpay and Hostinger. My role is to review the existing setup and handle agreed maintenance, content updates and feature changes where client access permits. This is a continuation of an inherited implementation, not an original from-scratch build. Its existing structure and configuration need to be understood before making changes.
 
 Private client projects are identified as private. Their source code is not linked publicly; walkthroughs or screenshots should be shared only where the client has approved disclosure.
 
