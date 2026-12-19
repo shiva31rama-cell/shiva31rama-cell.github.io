@@ -278,3 +278,50 @@ a{color:inherit}
   .main-nav{background:#FBFCF8;border-color:var(--line)}
   .main-nav .nav-cta{background:var(--ink);color:#fff}
 }
+
+
+/* Section backgrounds: distinct, coordinated colour fields across the page. */
+.hero{position:relative;isolation:isolate}
+.hero::before{
+  content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;
+  transform:translateX(-50%);
+  background:linear-gradient(118deg,#E5F2F8 0%,#E7F5EF 58%,#FFF1DC 100%);
+}
+.work-section{background:#FFFCF5;box-shadow:0 0 0 100vmax #FFFCF5;clip-path:inset(0 -100vmax)}
+.project-card:nth-child(4n+2){background:#FFF5E9;border-color:#F0E1D0}
+.project-card:nth-child(4n+3){background:#F0EFFA;border-color:#DFDDF0}
+.project-card:nth-child(4n+4){background:#EAF4F8;border-color:#D6E7EE}
+.project-card.featured{background:#E3F2E9;border-color:#C6DFD1}
+.depth-section{background:#EFEDFA}
+.about-section{position:relative;isolation:isolate}
+.about-section::before{
+  content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;
+  transform:translateX(-50%);background:#FFF0E8;
+}
+.process-section{position:relative;isolation:isolate;padding-top:68px}
+.process-section::before{
+  content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;
+  transform:translateX(-50%);background:#FFF7DE;
+}
+.contact-section{background:#E6F2F6;border-color:#D4E6ED}
+
+/* Theme effect 1: a soft ambient highlight behind the hero content. */
+.hero-copy{position:relative}
+.hero-copy::before{
+  content:"";position:absolute;z-index:-1;width:260px;height:260px;left:-75px;top:-65px;
+  border-radius:50%;background:rgba(255,255,255,.52);filter:blur(28px);pointer-events:none;
+}
+
+/* Theme effect 2: restrained depth when a project card is hovered. */
+.project-card{box-shadow:0 1px 0 rgba(25,51,45,.025);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.project-card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(25,51,45,.09)}
+
+/* Theme effect 3: a small accent rail appears when a service row is hovered. */
+.service-list article{position:relative;padding-left:12px;border-left:3px solid transparent;transition:background-color .18s ease,border-color .18s ease}
+.service-list article:hover{background:rgba(255,255,255,.055);border-left-color:#F2C46F}
+
+/* Keep keyboard focus and reduced-motion behaviour clear. */
+.button:focus-visible,.filter:focus-visible,.main-nav a:focus-visible{outline:2px solid #D89D35;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){
+  .project-card,.service-list article{transition:none}
+}
