@@ -20,7 +20,7 @@ The portfolio uses a text-led project list rather than fabricated interface mock
 - **Suprabhath Digital Menu** — React and TypeScript restaurant menu with category browsing, search, dietary filters, item details and a local cart preview. The described version does not include online checkout, payment processing or server-side order submission. Source repository is private.
 - **Biryani Spot Digital Menu** — 113 menu entries across 13 categories, bilingual display, search, dietary filters, Half/Full pricing and PWA/offline app-shell support.
 - **Vemparajugari Vantillu** — restaurant and pickle catalogue in one bilingual experience, with item details, search, install metadata and an offline app-shell fallback.
-- **7 Senses Digital Menu** — static English/Telugu menu with 251 listed rows across 32 categories, predictive search, food filters, signature-dish discovery and four selectable themes. It does not include ordering, payment or an admin backend. Source repository is private.
+- **7 Senses Digital Menu** — static English/Telugu menu with 251 listed rows across 32 categories, predictive search, food filters, signature-dish discovery and four selectable themes. It does not include ordering, payment or an admin backend. The source repository is public; client assets and business details should still be shared in line with the owner's approval.
 - **Chocodew — The Bakeshop** — premium bilingual menu with keyboard-assisted search, sticky category navigation, size selection, favourites and a waiter-ready order list. It does not process online payments or submit orders automatically. Source repository is private.\n- **Venkateswara Book Store Corner** — an existing WordPress e-commerce website taken over for maintenance and planned updates. Its inherited stack includes WooCommerce, PHP, Razorpay and Hostinger; this is continuation work, not a from-scratch build.
 
 ### Software systems
@@ -103,3 +103,7 @@ LinkedIn: https://www.linkedin.com/in/tirumala-manda-983993336
 - Ask clients before publishing their logos, screenshots, names or private project details.
 - Update the selected-work count and category filters whenever a project card is added or removed.
 - Re-check mobile layout, keyboard navigation, links and the deployed Pages site after edits.
+
+## Project interview guide
+
+For simple explanations of the portfolio projects, their workflows, technology choices, current limitations and interview talking points, see [docs/PROJECT_INTERVIEW_GUIDE.md](docs/PROJECT_INTERVIEW_GUIDE.md).
